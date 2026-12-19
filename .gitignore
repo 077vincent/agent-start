@@ -1,0 +1,20 @@
+# 敏感配置与密钥（严禁提交）
+.env
+.env.*
+!.env.example
+
+# 虚拟环境与 Python 缓存
+.venv/
+__pycache__/
+*.py[cod]
+
+# IDE 配置
+.idea/
+.vscode/
+
+# 运行时产物
+chapter02/travel_assistant/runs/
+chapter02/2-*/result.json
+chapter02/2-*/experience.html
+chapter02/2-1_validation_update/itinerary.md
+chapter02/2-2_result_recovery/itinerary.md
